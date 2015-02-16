@@ -13,7 +13,7 @@
 **Welke gegevens zijn nodig van een docent/SLB'er?**  
 Naam, e-mailadres, koppeling tussen klas
 
-**Wie gaat de studenten invoeren?** 
+**Wie gaat de studenten invoeren?**  
 Import functie die een bepaalde lijst invoert. (OSB, Riemke Agema)
 
 **Hoe kunnen leraren inloggen?**  
