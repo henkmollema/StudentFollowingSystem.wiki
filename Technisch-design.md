@@ -37,6 +37,13 @@ Een view bevat de html van de pagina. Een view wordt aangeroepen door de control
 ### View model
 Een view model lijkt op een model. Alleen is deze geoptimaliseerd voor de gebruikersinterface. Alle data die nodig is om een view te laten zien zit in een view model. Een view model bevat ook validatie regels die gebruikt kunnen worden in de view om de ingevoerde data van een gebruiker te kunnen valideren, daarin verschilt een view model ten opzichte van een domain model.
 
+## In het kort
+- Een repository haalt data op uit de database in de vorm van domain models.
+- Een controller bevat acties die requests van gebruikers afhandelen.
+- Een domain model bevat de data van een entiteit binnen de applicatie.
+- Een view model lijkt op een domain model. Hierin zit alle data die nodig is om een view te laten zien en te valideren.
+- Een view bevat de html en wordt dynamisch gemaakt d.m.v. een view model.
+
 ## Voorbeeld
 Een concreet voorbeeld van bovenstaande principes:
 
@@ -107,7 +114,7 @@ Het `StudentModel` is het ViewModel van `Student`. Hierin zijn ook validaties va
 ```csharp
 public class StudentController : Controller
 {
-	private readonly StudentRepository c = new StudentRepository();
+	private readonly StudentRepository _studentRepository = new StudentRepository();
 
 	public ActionResult Create()
 	{
