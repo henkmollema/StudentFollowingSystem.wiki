@@ -1,7 +1,7 @@
 De SVS applicatie maakt gebruikt van de volgende principes:
 
 ### Repositories
-Een repository is een abstractie laag bovenop de database laag in een applicatie. Hierin worden SQL queries gemaakt, uitgevoerd en 'gemapped' naar objecten ((domain) models). Door de code die database aanspreekt te verzamelen in een repository voorkom je dat door de hele applicatie heel dubbele code voorkomt die entiteiten uit de database ophaalt. 
+Een repository is een abstractie laag bovenop de database laag in een applicatie. Hierin worden SQL queries gemaakt, uitgevoerd en 'gemapped' naar objecten ((domain) models). Door de code die de database aanspreekt te verzamelen in een repository, voorkom je dat door de hele applicatie dubbele code staat die entiteiten uit de database ophaalt. 
 
 Voorbeeld: je wilt een student ophalen o.b.v. zijn ID. Dit kun je in de controller doen, maar dat betekent dat je in elke controller en een aantal acties deze code moet schrijven:
 ```csharp
